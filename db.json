@@ -1,0 +1,39 @@
+{
+  "finances": [
+    {
+      "description": "aaaa",
+      "amount": 400000,
+      "date": "20/20/3000",
+      "type": "chi",
+      "id": 4
+    },
+    {
+      "description": "aaa",
+      "amount": 70000,
+      "date": "7/5/2006",
+      "type": "chi",
+      "id": 5
+    },
+    {
+      "description": "aaa",
+      "amount": 20000,
+      "date": "4/4/2014",
+      "id": 6
+    },
+    {
+      "description": "Quần áo",
+      "amount": 20000,
+      "date": "2006-07-06",
+      "type": "Thu",
+      "id": 7
+    },
+    {
+      "description": "Quần áo",
+      "amount": 7000,
+      "date": "4245-05-05",
+      "type": "Chi",
+      "id": 8
+    }
+  ],
+  "users": []
+}
